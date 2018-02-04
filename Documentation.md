@@ -495,33 +495,6 @@ set {_x} to the npc name of the last citizen
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (citizen|npc) skin [name] of %citizen%
-[the] %citizen%'s (citizen|npc) skin [name]
-```
- 
-</p></details>
-<p>
-</p>
-<table>
-  <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
-  <th><div title="What type it returns">Return type</div</th>
-  <td>Text</td>
-  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
-  <td>none</td>
-</table>
- 
----
- 
-### Citizen Name
-Returns a citizen's name
- 
-```java
-set {_x} to the npc name of the last citizen
-```
-<details><summary>Syntaxes</summary><p>
- 
-```java
 [the] (citizen|npc) name of %citizen%
 [the] %citizen%'s (citizen|npc) name
 ```
@@ -535,7 +508,34 @@ set {_x} to the npc name of the last citizen
   <th><div title="What type it returns">Return type</div</th>
   <td>Text</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
-  <td>none</td>
+  <td>set</td>
+</table>
+ 
+---
+ 
+### Citizen Skin
+Returns a citizen's skin name
+ 
+```java
+set {_x} to the npc skin of last citizen
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] (citizen|npc) skin [name] of %citizen%
+[the] %citizen%'s (citizen|npc) skin [name]
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>0.1</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Text</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>set, delete and reset</td>
 </table>
  
 ---
