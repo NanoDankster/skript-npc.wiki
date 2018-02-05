@@ -162,7 +162,6 @@ if target entity is a citizen:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>0.1.1</td>
 </table>
-
 ## Effects
  
 ### Animate Citizen
@@ -277,11 +276,11 @@ despawn %citizen%
  
 ---
  
-### Despawn Citizen
-Despawns a spawned citizen.
+### Destroy Citizen
+Destroys a citizen.
  
 ```java
-despawn the last created citizen
+destroy the last created citizen
 ```
 <details><summary>Syntaxes</summary><p>
  
@@ -401,8 +400,8 @@ if entity of the last citizen is entity of event-citizen:
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the]npc entity[s] of %citizen%
-%citizen%'[s] npc entity[s]
+[the] npc entityof %citizen%
+%citizen%'s npc entity
 ```
  
 </p></details>
@@ -428,8 +427,8 @@ if id of the event-citizen is 5:
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the]id[entifier][s] of %citizen%
-%citizen%'[s] id[entifier][s]
+[the] id[entifier]of %citizen%
+%citizen%'s id[entifier]
 ```
  
 </p></details>
@@ -455,8 +454,8 @@ set name of the last npc to "Nano"
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the]name[s] of %citizen%
-%citizen%'[s] name[s]
+[the] nameof %citizen%
+%citizen%'s name
 ```
  
 </p></details>
@@ -482,8 +481,8 @@ set skin of the last npc to "Nano"
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the]skin [name][s] of %citizen%
-%citizen%'[s] skin [name][s]
+[the] skin [name]of %citizen%
+%citizen%'s skin [name]
 ```
  
 </p></details>
@@ -509,8 +508,8 @@ set vulnerability of the last npc to false
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the]vulnerability[s] of %citizen%
-%citizen%'[s] vulnerability[s]
+[the] vulnerabilityof %citizen%
+%citizen%'s vulnerability
 ```
  
 </p></details>
@@ -562,8 +561,8 @@ if citizen of target entity is the last citizen:
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the]citizen[s] of %entity%
-%entity%'[s] citizen[s]
+[the] citizenof %entity%
+%entity%'s citizen
 ```
  
 </p></details>
