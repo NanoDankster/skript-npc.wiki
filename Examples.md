@@ -5,23 +5,17 @@ You can send me a direct message on Discord (**`Nano#1334`**) for your examples!
 ##### Example 1
 
 ```vb
-on npc left click:
-    send "Citizen leftclicked." to console
-    send "Name of that citizen is %npc name of event-citizen%" to console
-    send "ID of that citizen is %npc id of event-citizen%." to console
-    
-on npc right click:
-    send "Citizen rightclicked." to console
-    send "Name of that citizen is %npc name of event-citizen%." to console
-    send "ID of that citizen is %npc id of event-citizen%." to console
-    
+on rightclick with stick:
+    if target entity is a citizen:
+        send "%name of citizen of target entity%"
+
 command sendinfo:
     trigger:
         set {_x} to citizen of target entity
-        send "ID %npc id of {_x}%"
-        send "Name %npc name of {_x}%"
-        send "Skin name %npc skin name of {_x}%"
-        send "Vulnerability %npc vulnerability of {_x}%"
+        send "ID: %id of {_x}%"
+        send "Name: %name of {_x}%"
+        send "Skin name: %skin name of {_x}%"
+        send "Vulnerability: %vulnerability of {_x}%"
         
 command createnpc <string>:
     trigger:
