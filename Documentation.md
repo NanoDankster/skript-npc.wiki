@@ -4,7 +4,6 @@
   * [Effects](#effects)
   * [Expressions](#expressions)
  
-
 ## Events
  
 ### On Citizen Create
@@ -161,7 +160,7 @@ if target entity is a citizen:
 </p>
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
+  <td>0.1.1</td>
 </table>
 
 ## Effects
