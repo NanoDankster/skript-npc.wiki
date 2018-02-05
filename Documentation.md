@@ -4,6 +4,7 @@
   * [Effects](#effects)
   * [Expressions](#expressions)
  
+
 ## Events
  
 ### On Citizen Create
@@ -47,68 +48,6 @@ on citizen despawn:
  
 ```java
 [on] (citizen|npc) despawn
-```
- 
-</p></details>
-<details><summary>Event values</summary><p>
- 
-```java
-event-citizen
-```
- 
-</p></details>
-<p>
-</p>
-<table>
-  <th><div title="Since which version it was added.">Since</div></th>
-  <td>1.0</td>
-  <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
-  <td>true</td>
-</table>
- 
----
- 
-### On Citizen Left Click
-Called when a citizen is left clciked.
- 
-```java
-on citizen leftclick:
-```
-<details><summary>Syntaxes</summary><p>
- 
-```java
-[on] (citizen|npc) left[ ]click
-```
- 
-</p></details>
-<details><summary>Event values</summary><p>
- 
-```java
-event-citizen
-```
- 
-</p></details>
-<p>
-</p>
-<table>
-  <th><div title="Since which version it was added.">Since</div></th>
-  <td>1.0</td>
-  <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
-  <td>true</td>
-</table>
- 
----
- 
-### On Citizen Right Click
-Called when a citizen is right clciked.
- 
-```java
-on citizen rightclick:
-```
-<details><summary>Syntaxes</summary><p>
- 
-```java
-[on] (citizen|npc) right[ ]click
 ```
  
 </p></details>
@@ -193,6 +132,28 @@ if the last citizen is paused:
  
 ```java
 [the] %citizen% is paused
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>0.1</td>
+</table>
+ 
+---
+ 
+### Entity Is Citizen
+Checks if an entity is a citizen.
+ 
+```java
+if target entity is a citizen:
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+%entity% is [a] (citizen|npc)
 ```
  
 </p></details>
@@ -433,16 +394,16 @@ all [created] (citizen|npc)s
 ---
  
 ### Citizen Entity
-Returns the entity of a citizen
+Returns the entity of a citizen. Cannot be changed.
  
 ```java
-set {_x} to the npc entity of the last citizen
+if entity of the last citizen is entity of event-citizen:
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (citizen|npc) entity of %citizen%
-[the] %citizen%'s (citizen|npc) entity
+[the]npc entity[s] of %citizen%
+%citizen%'[s] npc entity[s]
 ```
  
 </p></details>
@@ -450,7 +411,7 @@ set {_x} to the npc entity of the last citizen
 </p>
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
+  <td>0.1.1</td>
   <th><div title="What type it returns">Return type</div</th>
   <td>Entity</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
@@ -460,16 +421,16 @@ set {_x} to the npc entity of the last citizen
 ---
  
 ### Citizen ID
-Returns the ID of a citizen.
+Returns the ID of a citizen. Cannot be changed.
  
 ```java
-set {_x} to npc id of the last citizen
+if id of the event-citizen is 5:
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-(citizen|npc) id of %citizen%
-%citizen%'s (citizen|npc) id
+[the]id[entifier][s] of %citizen%
+%citizen%'[s] id[entifier][s]
 ```
  
 </p></details>
@@ -477,7 +438,7 @@ set {_x} to npc id of the last citizen
 </p>
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
+  <td>0.1.1</td>
   <th><div title="What type it returns">Return type</div</th>
   <td>Number</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
@@ -487,16 +448,16 @@ set {_x} to npc id of the last citizen
 ---
  
 ### Citizen Name
-Returns a citizen's name
+Returns the name of a citizen. Can be set and reset to its ID.
  
 ```java
-set {_x} to the npc name of the last citizen
+set name of the last npc to "Nano"
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (citizen|npc) name of %citizen%
-[the] %citizen%'s (citizen|npc) name
+[the]name[s] of %citizen%
+%citizen%'[s] name[s]
 ```
  
 </p></details>
@@ -504,7 +465,7 @@ set {_x} to the npc name of the last citizen
 </p>
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
+  <td>0.1.1</td>
   <th><div title="What type it returns">Return type</div</th>
   <td>Text</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
@@ -514,16 +475,16 @@ set {_x} to the npc name of the last citizen
 ---
  
 ### Citizen Skin
-Returns a citizen's skin name
+Returns the skin name of a citizen. Can be set and reset to "Steve" skin.
  
 ```java
-set {_x} to the npc skin of last citizen
+set skin of the last npc to "Nano"
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (citizen|npc) skin [name] of %citizen%
-[the] %citizen%'s (citizen|npc) skin [name]
+[the]skin [name][s] of %citizen%
+%citizen%'[s] skin [name][s]
 ```
  
 </p></details>
@@ -531,26 +492,26 @@ set {_x} to the npc skin of last citizen
 </p>
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
+  <td>0.1.1</td>
   <th><div title="What type it returns">Return type</div</th>
   <td>Text</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
-  <td>set, delete and reset</td>
+  <td>set</td>
 </table>
  
 ---
  
 ### Citizen Vulnerability
-Returns the vulnerability of a citizen.
+Returns the vulnerability of a citizen. Can be set and reset to true.
  
 ```java
-set {_x} to npc vulnerability of the last citizen
+set vulnerability of the last npc to false
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (citizen|npc) vulnerability of %citizen%
-[the] %citizen%'s (citizen|npc) vulnerability
+[the]vulnerability[s] of %citizen%
+%citizen%'[s] vulnerability[s]
 ```
  
 </p></details>
@@ -558,11 +519,11 @@ set {_x} to npc vulnerability of the last citizen
 </p>
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
+  <td>0.1.1</td>
   <th><div title="What type it returns">Return type</div</th>
   <td>Boolean</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
-  <td>set, delete and reset</td>
+  <td>set</td>
 </table>
  
 ---
@@ -594,16 +555,16 @@ set {_x} to the citizen from npc id 1
 ---
  
 ### Entity Citizen
-Returns the citizen of an entity.
+Returns the citizen of an entity. Cannot be changed.
  
 ```java
-set {_x} to the citizen of target entity
+if citizen of target entity is the last citizen:
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (citizen|npc) of %entity%
-[the] %entity%'s (citizen|npc)
+[the]citizen[s] of %entity%
+%entity%'[s] citizen[s]
 ```
  
 </p></details>
@@ -611,7 +572,7 @@ set {_x} to the citizen of target entity
 </p>
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1</td>
+  <td>0.1.1</td>
   <th><div title="What type it returns">Return type</div</th>
   <td>citizen</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
