@@ -2,7 +2,7 @@ All animations:
 
 ```
 sit
-sleep
+sleep [Only works on a bed!]
 sneak
 start use mainhand item
 start use offhand item
