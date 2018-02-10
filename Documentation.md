@@ -392,33 +392,6 @@ all [created] (citizen|npc)s
  
 ---
  
-### Citizen Entity
-Returns the entity of a citizen. Cannot be changed.
- 
-```java
-if entity of the last citizen is entity of event-citizen:
-```
-<details><summary>Syntaxes</summary><p>
- 
-```java
-[the] npc entity of %citizen%
-%citizen%'[s] npc entity
-```
- 
-</p></details>
-<p>
-</p>
-<table>
-  <th><div title="Since which version it was added.">Since</div></th>
-  <td>0.1.1</td>
-  <th><div title="What type it returns">Return type</div</th>
-  <td>Entity</td>
-  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
-  <td>add, remove and remove all</td>
-</table>
- 
----
- 
 ### Citizen ID
 Returns the ID of a citizen. Cannot be changed.
  
@@ -428,8 +401,8 @@ if id of the event-citizen is 5:
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] id[entifier] of %citizen%
-%citizen%'[s] id[entifier]
+[the] [npc] id[entifier] of %citizen%
+%citizen%'[s] [npc] id[entifier]
 ```
  
 </p></details>
@@ -455,8 +428,8 @@ set name of the last npc to "Nano"
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] name of %citizen%
-%citizen%'[s] name
+[the] [npc] name of %citizen%
+%citizen%'[s] [npc] name
 ```
  
 </p></details>
@@ -482,8 +455,8 @@ set skin of the last npc to "Nano"
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] skin [name] of %citizen%
-%citizen%'[s] skin [name]
+[the] [npc] skin [name] of %citizen%
+%citizen%'[s] [npc] skin [name]
 ```
  
 </p></details>
@@ -509,8 +482,8 @@ set vulnerability of the last npc to false
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] vulnerability of %citizen%
-%citizen%'[s] vulnerability
+[the] [npc] vulnerability of %citizen%
+%citizen%'[s] [npc] vulnerability
 ```
  
 </p></details>
@@ -531,12 +504,12 @@ set vulnerability of the last npc to false
 Returns a citizen from its ID.
  
 ```java
-set {_x} to the citizen from npc id 1
+set {_x} to the citizen from id 1
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (citizen|npc) from id[entifier] %number%
+[the] (citizen|npc) (with|from) id[entifier] %number%
 ```
  
 </p></details>
