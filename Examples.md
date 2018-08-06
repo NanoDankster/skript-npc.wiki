@@ -1,4 +1,4 @@
-You can send me a direct message on Discord (**`Nano#1334`**) for your examples!
+You can send me a direct message on Discord (**`NanoDankster#2721`**) for your examples!
 
 ---
 
